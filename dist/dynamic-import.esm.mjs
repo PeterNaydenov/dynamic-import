@@ -1,4 +1,4 @@
-//#region src/main.js
+// src/main.js
 var e = (e) => e.default ?? e;
 function t(t, n = e) {
 	return function(e) {
@@ -6,5 +6,4 @@ function t(t, n = e) {
 		return e.forEach((e) => r.push(t(e).then(n).catch((e) => null))), Promise.all(r);
 	};
 }
-//#endregion
 export { t as default };
