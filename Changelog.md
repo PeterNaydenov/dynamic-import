@@ -2,6 +2,13 @@
 
 
 
+### 1.2.1 (2026-12-25)
+- [x] Dev dependency update. Typescript v.7.0.0;
+- [x] Dev dependency update. Vite - v.8.4.6;
+- [x] Dev dependency update. Vitest v.5.1.2;
+
+
+
 ### 1.2.0 (2026-09-19)
 - [x] Dev dependency update. Typescript v.7.0.0;
 - [x] Dev dependency update. Vitest v.5.0.0;
